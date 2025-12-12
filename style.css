@@ -1,0 +1,124 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+html{
+  overflow: hidden;
+}
+body {
+  background-color: rgb(240, 237, 237);
+  overflow: hidden;
+  
+}
+main {
+  background-color: white;
+  width: fit-content;
+  margin-left: auto;
+  margin-right: auto;
+  margin-top: 2em;
+  padding: 2em;
+  border-radius: 0.2em;
+}
+h2 {
+  text-align: center;
+  margin-bottom: 2em;
+}
+label {
+  margin-right: 1em;
+}
+input {
+  margin-right: 0.5em;
+  height: 2em;
+  padding: 0.5em;
+}
+hr {
+  margin-top: 3em;
+}
+.condiner {
+  width: fit-content;
+  border: 1px solid gray;
+  padding: 2em;
+}
+table tr thead th {
+  display: flex;
+  justify-content: space-evenly;
+}
+.button1 {
+  background-color: green;
+  color: white;
+  padding: 0.5em;
+  border: none;
+  border-radius: 0.2em;
+}
+table {
+  margin-top: 2em;
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9em;
+  text-align: left;
+}
+table thead {
+  background-color: green;
+  padding: 0.5em;
+  border-radius: 0.2em;
+}
+td {
+  padding: 0.5em;
+}
+table thead tr th {
+  padding: 0.5em;
+  color: white;
+}
+table tbody tr td {
+   padding: 0.8em;
+}
+table tbody{
+    margin-top: 1em;
+}
+table tbody tr{
+    border-bottom: 1px solid #dddddd;
+}
+table tbody tr:nth-of-type(even){
+    background-color: rgb(212, 249, 212);
+}
+.edit{
+    border: none;
+    padding: 0.5em;
+    background-color: rgb(14, 136, 55);
+    border-radius: 0.2em;
+    color: white;
+}
+.delet{
+    border: none;
+    padding: 0.5em;
+    border-radius: 0.2em;
+    background-color: rgb(146, 19, 19);
+    color: white;
+}
+table thead tr td .buttons{
+    text-align: right;
+}
+table td:last-child{
+    text-align: end;
+}
+table th:last-child{
+    text-align: end;
+    padding-right: 2em;
+}
+table tbody tr:last-child{
+  border-bottom: 1px solid green;
+}
+
+@media all and (max-width:650px) {
+  .condiner{
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    
+  }
+  input{
+    margin-bottom: 1em;
+  }
+  
+}
